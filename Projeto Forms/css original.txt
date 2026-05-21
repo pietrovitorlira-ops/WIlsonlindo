@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #ffffff70;
+}
+
+#titulo-site {
+    margin: 0;
+    font-size: 1.8rem; /* Unidade relativa para texto */
+}
+
+.container {
+    width: 90%; /* Mais largo no mobile para aproveitar espaço */
+    max-width: 1200px; /* Limite para telas muito grandes */
+    margin: 20px auto;
+}
+
+/* --- Layout em Grade (Responsividade com Flexbox/Grid) --- */
+
+.news-grid {
+    display: flex;
+    flex-direction: column; /* Uma notícia embaixo da outra no celular */
+    gap: 20px;
+}
+
+.noticia {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imagens Responsivas */
+.noticia img {
+    width: 100%;       /* Ocupa toda a largura do card */
+    height: 200px;      /* Mantém a proporção */
+    display: block;
+    border-radius: 5px;
+    object-fit: cover; /* Evita que a imagem fique esticada */
+}
+
+.noticia h2 {
+    font-size: 1.4rem;
+    margin: 15px 0;
+}
+
+.noticia a {
+    align-self: flex-start; /* Botão não estica na largura toda */
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.noticia a:hover {
+    background-color: #0056b3;
+}
+
+
+/* --- Media Queries (Para telas maiores) --- */
+
+/* Tablet (Acima de 768px) */
+@media (min-width: 768px) {
+    .news-grid {
+        flex-direction: row; /* Coloca as notícias lado a lado */
+        flex-wrap: wrap;     /* Permite quebrar linha se necessário */
+    }
+
+    .noticia {
+        flex: 1 1 calc(50% - 20px); /* Duas colunas */
+    }
+
+    #titulo-site {
+        font-size: 2.5rem;
+    }
+}
+
+/* Desktop (Acima de 1024px) */
+@media (min-width: 1024px) {
+    .noticia {
+        flex: 1; /* Três colunas iguais */
+    }
+    
+    .container {
+        width: 80%;
+    }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f6f8;
+    border-radius: 10px;
+}
+
+/* Body: fonte serif */
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff); /* gradiente suave de fundo */
+}
+
+/* Títulos: fonte serif clássica */
+h1, h2 {
+    font-family: 'Times New Roman', serif;
+}
+
+/* Título principal: centralizado e maior */
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+/* Subtítulo “Principais Noticias”: menor e centralizado */
+#titulo-principal {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.carousel-container {
+    width: 900px;
+    height: 400px;
+    position: relative;
+    overflow: hidden; /* Esconde slides fora da área */
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    
+}
+
+/* Esconder os inputs de rádio */
+input[type="radio"] { display: none; }
+
+.slides {
+    width: 300%; /* 100% * número de slides */
+    height: 100%;
+    display: flex;
+    transition: transform 1.5s ease-in-out;
+    position: center;
+}
+
+.slide {
+    width: 33.333%; /* 100% / número de slides */
+    height: 100%;
+    
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* cover */
+}
+
+/* Lógica de navegação */
+#slide1:checked ~ .slides { transform: translateX(0); }
+#slide2:checked ~ .slides { transform: translateX(-33.333%); }
+#slide3:checked ~ .slides { transform: translateX(-66.666%); }
+
+/* Botões de navegação (bullets) */
+.navigation {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    position: center;
+}
+
+.navigation label {
+    width: 15px;
+    height: 15px;
+    background-color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #333;
+    transition: background 0.3s;
+    position: center;
+}
+
+/* Destaque do slide ativo */
+#slide1:checked ~ .navigation label[for="slide1"],
+#slide2:checked ~ .navigation label[for="slide2"],
+#slide3:checked ~ .navigation label[for="slide3"] {
+    background-color: #333;
+}
+
+/* --- Estilos Base (Mobile First) --- */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    line-height: 1.6; /* Melhora a leitura em telas pequenas */
+}
+
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#noticia {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Imagens com cantos arredondados */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.saiba-mais {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #1e3a8a;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.saiba-mais:hover {
+    background: #0f265f;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

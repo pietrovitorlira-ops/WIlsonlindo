@@ -1,0 +1,168 @@
+html,
+body{
+    margin:0;
+    padding:0;
+    min-height:100%;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg,#f79c52,#6d2410);
+    color:#222;
+}
+
+
+
+.topo-flex{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px 5%;
+}
+
+.topo-flex h1{
+    font-size:42px;
+    color:#c0392b;
+    font-weight:bold;
+}
+
+
+
+.container{
+    width:70%;
+    max-width:900px;
+    margin:25px auto;
+    background:#ffffff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.10);
+}
+
+/* AREA DOS BOTOES */
+
+.acoes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+
+
+.btn{
+    background:linear-gradient(180deg,#ff5a1f,#d84315);
+    border:none;
+    color:white;
+    padding:14px 20px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    background:linear-gradient(180deg,#ff7043,#e64a19);
+}
+
+
+
+.formulario{
+    margin-top:25px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#333;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+    box-sizing:border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border:1px solid #ff5a1f;
+    box-shadow:0 0 5px rgba(255,90,31,0.4);
+}
+
+/* TITULOS */
+
+h1{
+    margin:0;
+}
+
+h2{
+    font-size:34px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+
+.card{
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    padding:18px;
+    margin-top:15px;
+    background:#fafafa;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.01);
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* CHECKBOX */
+
+.checkbox-group{
+    margin-top:10px;
+}
+
+.checkbox-group label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:normal;
+}
+
+.checkbox-group input{
+    width:auto;
+}
+
+
+
+@media(max-width:768px){
+
+    .container{
+        width:90%;
+        padding:20px;
+    }
+
+    .acoes{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    .topo-flex h1{
+        font-size:30px;
+        text-align:center;
+    }
+}

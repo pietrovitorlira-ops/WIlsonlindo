@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-Br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cardápio Pizzaria</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="titulo-principal">Pedido da Pizzaria</h1>
+    </header>
+    <div class="container">
+      <form>
+        <h2>Monte seu pedido</h2>
+
+<label for="sabor">Sabor:</label>
+        <select id="pedidos">
+          <option>Calabresa</option>
+          <option>Baiana</option>
+          <option>Frango c/Catupiry</option>
+          <option>Queijo</option>
+          <option>Carne</option>
+        </select>
+        <label for="bebidas">Bebidas:</label>
+        <select id="bebidas">
+          <option>Guaraná</option>
+          <option>Pepsi</option>
+          <option>Fanta Uva</option>
+          <option>Fanta Laranja</option>
+        </select>
+<h2>Informações de Pagamento</h2>
+        <label for="nome">Nome:</label>
+       <input type="text" id="nome" required>
+               <label for="nome">Endereço:</label>
+       <input type="text" id="endereço" required>
+        <label for="pagamento">Forma de Pagamento:</label>
+        <select id="pagamento">
+          <option>PIX</option>
+          <option>Cartão</option>
+          <option>Dinheiro físico</option>
+        </select>
+        <br/><br/>
+
+        <button for="Enviar">Enviar pedido</button>
+      </form>
+    </div>
+  </body>
+</html>

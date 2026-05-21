@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+      <title>Cadastro de Alunos</title>
+</head>
+<body>
+
+ <div class="container">
+    <h1 id="titulo-principal">Lista de Alunos</h1>
+    <table border="3">
+
+        <caption>Alunos do Curso</caption>
+
+        <thread>
+            <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Curso</th>
+            </tr>
+        </thread>
+
+        <tbody>
+
+        <tr>
+        <td>Arthur</td>
+        <td>16</td>
+        <td>DS</td>
+        </tr>
+
+
+        <tr>
+        <td>Ana</td>
+        <td>18</td>
+        <td>DS</td>
+        </tr>
+
+        
+        <tr>
+        <td>Caio</td>
+        <td>17</td>
+        <td>DS</td>
+        </tr>
+
+        
+        <tr>
+        <td>Marcelo</td>
+        <td>25</td>
+        <td>Eletrônica</td>
+        </tr>
+    
+        </tbody>
+
+    </table>
+
+    <hr>
+
+    <h2>Cadastro de Alunos</h2>
+
+    <form>
+        
+       <label for="nome">Nome:</label>
+       <input type="text" id="nome" required>
+
+       <br><br>
+
+       <label for="email">Email:</label>
+       <input type="email" id="email" required>
+
+     <br><br>
+
+       <label for="idade">Idade:</label>
+       <input type="number" id="idade" required>
+
+       <br><br>
+
+       <label for="curso">Curso:</label>
+
+
+       <select id="curso">
+       <option>Desenvolvimento de Sistemas</option>
+       <option>Informática</option>
+       <option>Admnistração</option>
+       </select>
+
+       <br><br>
+
+       <button for="Enviar">Enviar:</button>
+
+
+    </form>
+    </div>
+</body>
+</html>
